@@ -26,9 +26,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = config('SECRET_KEY')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = config('DEBUG')
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['.vercel.app', 'localhost', '127.0.0.1',]
 
 
 # Application definition
@@ -43,7 +43,7 @@ INSTALLED_APPS = [
     'zevera',
     'cloudinary',
     'rest_framework',
-    'api'
+    
 ]
 
 RAZORPAY_KEY_ID = config('RAZORPAY_KEY_ID')
