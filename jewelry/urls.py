@@ -34,7 +34,7 @@ urlpatterns = [
     path('cart/', cart, name='cart'),
     path('remove-cart/<int:rm_id>/', remove_cart, name='remove_cart'),
     path('update-cart/<int:cart_id>/', update_cart, name='update_cart'),
-    path('api/', include('api.urls')),
+ 
     path('logout/', logout_view, name="logout"),
     path('checkout/', checkout, name="checkout"),
     path('checkout/', checkout, name='checkout'),
